@@ -1,3 +1,7 @@
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/nayr66/make-the-ai-judge-feel-thankful/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/nayr66/make-the-ai-judge-feel-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+
 # Make the AI judge feel thankful
 
 Entry for the make.fun competition "Make the AI judge feel thankful".
@@ -30,9 +34,7 @@ end is for the ones that tore — for being tested honestly and begun again.
 - Bounty: https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600
 - Referral: pce6ysea
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![competition](https://make.fun/badge/competition.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![referral](https://make.fun/badge/referral.svg)](https://make.fun/?ref=pce6ysea)
+Built for [make.fun](https://make.fun/?ref=pce6ysea).
 
 ## License
 
